@@ -1,0 +1,28 @@
+{
+  "name": "mailbase",
+  "version": "1.0.0",
+  "description": "Mailbase MCP server — campaigns, A/B testing, reply inbox, audiences, templates, and analytics over a workspace-scoped OAuth connection.",
+  "author": "Mailbase",
+  "homepage": "https://mailbase.french-web.com",
+  "repository": "https://github.com/mailbase-app/mailbase-codex-plugin",
+  "license": "MIT",
+  "keywords": ["email", "marketing", "mcp", "campaigns", "ab-testing", "reply-inbox"],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Mailbase",
+    "shortDescription": "Email workflow over MCP — drafts, A/B tests, replies, analytics.",
+    "longDescription": "Connect Codex to a Mailbase workspace via OAuth. Codex can list and complete AI tasks, draft campaign variants that auto-mirror into a draft A/B campaign, read reply threads, manage templates and audiences, and pull analytics — all scoped to one workspace by the OAuth grant. No write side-effects until you approve them in the Mailbase UI.",
+    "developerName": "Mailbase",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://mailbase.french-web.com",
+    "privacyPolicyURL": "https://mailbase.french-web.com/privacy",
+    "termsOfServiceURL": "https://mailbase.french-web.com/terms",
+    "defaultPrompt": [
+      "List my pending AI tasks in Mailbase and propose the next one to work on.",
+      "Draft 3 subject line variants for the next campaign."
+    ],
+    "brandColor": "#0F172A",
+    "logo": "./assets/logo.png"
+  }
+}
