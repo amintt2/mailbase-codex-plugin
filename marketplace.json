@@ -9,7 +9,7 @@
       "name": "mailbase",
       "source": {
         "source": "url",
-        "url": "https://github.com/mailbase-app/mailbase-codex-plugin",
+        "url": "https://github.com/amintt2/mailbase-codex-plugin",
         "ref": "main"
       },
       "policy": {

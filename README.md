@@ -60,6 +60,6 @@ Two options:
    contains `codex-plugin/`.
 
 Set the env var `NEXT_PUBLIC_CODEX_PLUGIN_REPO` in the app to whatever
-spec you publish under (e.g. `mailbase-app/mailbase-codex-plugin`); the
+spec you publish under (e.g. `amintt2/mailbase-codex-plugin`); the
 landing install card renders the right `codex plugin marketplace add`
 command from that.

@@ -4,7 +4,7 @@
   "description": "Mailbase MCP server — campaigns, A/B testing, reply inbox, audiences, templates, and analytics over a workspace-scoped OAuth connection.",
   "author": "Mailbase",
   "homepage": "https://mailbase.french-web.com",
-  "repository": "https://github.com/mailbase-app/mailbase-codex-plugin",
+  "repository": "https://github.com/amintt2/mailbase-codex-plugin",
   "license": "MIT",
   "keywords": ["email", "marketing", "mcp", "campaigns", "ab-testing", "reply-inbox"],
   "mcpServers": "./.mcp.json",
